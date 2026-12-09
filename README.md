@@ -75,8 +75,7 @@ code for ss 4:
 
 # OUTPUT:
 <img width="1047" height="592" alt="image" src="https://github.com/user-attachments/assets/4e45f58c-6ed6-4354-9b83-84d8b363dfba" />
-<img width="1047" height="592" alt="image" src="https://github.com/user-attachments/assets/99a37fc3-10cf-43dd-b874-19ba65a869ec" />
-<img width="1047" height="592" alt="image" src="https://github.com/user-attachments/assets/4006dc1c-3d9b-4d45-9a81-db665ce70bdc" />
+
 
 # RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
